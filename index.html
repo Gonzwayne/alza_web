@@ -121,6 +121,8 @@ footer{padding-block:32px 44px;background:#10101a;font-size:14px;color:var(--sof
 @media(max-width:800px){.hero,#club,.cab,.dos,.redes,#dudas{grid-template-columns:minmax(0,1fr)}.redes a{min-height:0}.hero>svg{top:auto;bottom:40px;left:max(-6%,50% - 280px);width:min(112%,560px);translate:none}#club .dice{order:0}#club>svg{left:max(-6%,50% - 280px)}}
 @media(max-width:600px){table{font-size:14px}th,td{padding:11px 7px}thead th{font-size:16px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+#consulta{max-width:640px;display:grid;gap:16px;scroll-margin-top:90px}#consulta label{display:grid;gap:6px;font-weight:600}
+#consulta input,#consulta select,#consulta textarea{width:100%;min-height:48px;padding:11px 14px;border:1.5px solid #6b6b86;border-radius:12px;background:var(--card);color:var(--ink);font:inherit;font-weight:400}#consulta textarea{resize:vertical}
 </style>
 </head>
 <body>
@@ -235,8 +237,25 @@ footer{padding-block:32px 44px;background:#10101a;font-size:14px;color:var(--sof
 <ul class="soft" style="list-style:disc;padding-left:20px"><li>Presentar tu negocio y tus servicios</li><li>Mostrar tu catálogo y tus datos de contacto</li><li>Prepararla para aparecer en Google</li></ul></article>
 </div>
 <p style="margin-top:28px">Como muestra, <a href="#inicio">Alza Tags</a>, <a href="#club">Alza Club</a> y esta misma página son desarrollos propios.</p>
-<div class="fila" style="margin-top:20px"><a class="btn" href="https://www.instagram.com/alza.digital.ar/" target="_blank" rel="noopener">Consultar por Instagram</a></div>
-<p class="soft" style="font-size:15px;margin-top:12px">Escribí por mensaje a @alza.digital.ar y contá qué hace tu negocio y qué te gustaría tener.</p>
+<form id="consulta" style="margin-top:36px">
+<h3 style="font-size:26px">Contanos tu idea y pedí presupuesto</h3>
+<p class="soft">Completá lo que sepas. Al enviar se abre tu correo con la consulta ya escrita.</p>
+<label>¿Qué querés desarrollar?<select name="que"><option>Una página web</option><option>Una aplicación</option><option>Una página web y una aplicación</option><option>Todavía no lo sé</option></select></label>
+<label>Tu nombre<input name="nombre" autocomplete="name" maxlength="80" required></label>
+<label>Tu negocio o empresa<input name="negocio" autocomplete="organization" maxlength="80" placeholder="Cómo se llama y a qué se dedica"></label>
+<label>Tu idea<textarea name="idea" rows="5" maxlength="1200" placeholder="Qué te gustaría tener y para qué lo usarías" required></textarea></label>
+<label>Presupuesto aproximado (opcional)<input name="presupuesto" maxlength="60" placeholder="Si ya tenés un monto en mente"></label>
+<div class="fila"><button class="btn" type="submit">Enviar consulta por correo</button><button class="btn line" type="button" id="copiarc">Copiar consulta</button></div>
+<p id="avisoc" role="status" style="color:var(--cian)"></p>
+<p class="soft" style="font-size:15px">La consulta nos llega cuando la enviás desde tu correo. También podés escribir a <a href="mailto:alza.club.contacto@gmail.com">alza.club.contacto@gmail.com</a> o por mensaje a <a href="https://www.instagram.com/alza.digital.ar/" target="_blank" rel="noopener">@alza.digital.ar</a>.</p>
+</form>
+<script>
+(()=>{const f=document.getElementById('consulta'),av=document.getElementById('avisoc'),v=n=>f.elements[n].value.trim(),
+txt=()=>[['Quiero',v('que')],['Nombre',v('nombre')],['Negocio',v('negocio')],['Mi idea',v('idea')],['Presupuesto aproximado',v('presupuesto')]].filter(x=>x[1]).map(x=>x[0]+': '+x[1]).join('\n\n');
+f.addEventListener('submit',e=>{e.preventDefault();av.textContent='Se abre tu correo: revisá la consulta y tocá Enviar. Si no se abre, usá Copiar consulta.';
+location.href='mailto:alza.club.contacto@gmail.com?subject='+encodeURIComponent('Consulta para Alza Digital: '+v('que').toLowerCase())+'&body='+encodeURIComponent(txt().replace(/\r?\n/g,'\r\n'))});
+document.getElementById('copiarc').addEventListener('click',async()=>{if(!f.reportValidity())return;try{await navigator.clipboard.writeText(txt());av.textContent='Copiada. Pegala en un correo o en un mensaje de Instagram.'}catch{av.textContent='No se pudo copiar. Escribinos por correo o por Instagram.'}})})();
+</script>
 </section>
 
 <section id="redes" class="band">
@@ -277,7 +296,7 @@ footer{padding-block:32px 44px;background:#10101a;font-size:14px;color:var(--sof
 
 <footer>
 <p>Alza Tags y Alza Club son apps independientes. No tienen relación con Instagram, Meta, YouTube, Google, Kick ni con las empresas de los juegos que se nombran.</p>
-<p>Contacto: <a data-red="instagram" href="#">@gonzwayne en Instagram</a> · Para negocios: <a href="https://www.instagram.com/alza.digital.ar/" target="_blank" rel="noopener">@alza.digital.ar</a></p>
+<p>Contacto: <a data-red="instagram" href="#">@gonzwayne en Instagram</a> · Para negocios: <a href="https://www.instagram.com/alza.digital.ar/" target="_blank" rel="noopener">@alza.digital.ar</a> y <a href="mailto:alza.club.contacto@gmail.com">alza.club.contacto@gmail.com</a></p>
 <p>Alza Tags: <a href="tags-privacidad.html">Política de privacidad</a> · <a href="tags-terminos.html">Términos de uso</a></p>
 <p><a href="arrepentimiento.html">Botón de arrepentimiento</a> · Atención por compras: <a href="mailto:alza.club.contacto@gmail.com">alza.club.contacto@gmail.com</a></p>
 <p>Alza Club: <a href="club-privacidad.html">Política de privacidad</a> · <a href="club-terminos.html">Términos de uso</a></p>
