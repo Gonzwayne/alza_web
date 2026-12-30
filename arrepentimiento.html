@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="es-AR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Botón de arrepentimiento - Alza</title>
+<style>body{font-family:sans-serif;max-width:40rem;margin:auto;padding:16px;line-height:1.5}label{display:block;margin:14px 0 4px;font-weight:600}input,select,textarea{width:100%;box-sizing:border-box;padding:10px;font:inherit}button,.b{display:inline-block;margin:14px 8px 0 0;padding:12px 18px;font:inherit;font-weight:600;border:0;border-radius:8px;background:#0b5cad;color:#fff;text-decoration:none;cursor:pointer}#codigo{font-size:1.4rem;font-weight:700}</style></head>
+<body>
+<h1>Botón de arrepentimiento</h1>
+<p>Usalo para pedir la cancelación de una compra hecha en Alza Club o Alza Tags y la devolución del pago. No hace falta registrarse.</p>
+<p>Tenés <strong>10 días corridos</strong> desde la compra para arrepentirte, sin dar motivos y sin costo.</p>
+<p>Tu código de trámite: <span id="codigo"></span></p>
+<label for="app">App</label>
+<select id="app"><option value="alza_club">Alza Club</option><option value="alza_tags">Alza Tags</option></select>
+<label for="dato">Número de operación de Mercado Pago, o correo y fecha del pago</label>
+<input id="dato" autocomplete="off">
+<p>Está en el comprobante que te mandó Mercado Pago. Nos sirve para encontrar tu compra.</p>
+<a class="b" id="enviar" href="mailto:alza.club.contacto@gmail.com">Pedirlo por correo</a>
+<button id="copiar" type="button">Copiar el pedido</button>
+<p id="aviso" role="status"></p>
+<p>Se abre tu correo con el pedido escrito: <strong>tenés que enviarlo</strong> para que nos llegue. Si no se abre, copiá el pedido y mandalo a alza.club.contacto@gmail.com.</p>
+<p>Te respondemos al mismo correo dentro de las 24 horas para confirmar que lo recibimos, con este código. Al devolverse el pago, se quitan los puntos, el Premium o el pack de esa compra.</p>
+<p><a href="index.html">Volver a la página</a></p>
+<script>
+const $=i=>document.getElementById(i),letras='ABCDEFGHJKMNPQRSTUVWXYZ23456789';
+const codigo='ALZA-'+[...crypto.getRandomValues(new Uint8Array(8))].map(n=>letras[n%letras.length]).join('');
+$('codigo').textContent=codigo;
+const app=new URLSearchParams(location.search).get('app');if(app==='alza_tags'||app==='alza_club')$('app').value=app;
+const texto=()=>`Quiero ejercer el derecho de arrepentimiento sobre una compra.\n\nCódigo de trámite: ${codigo}\nApp: ${$('app').selectedOptions[0].text}\nDatos de la compra: ${$('dato').value.trim()||'(completar)'}`;
+const arma=()=>{$('enviar').href='mailto:alza.club.contacto@gmail.com?subject='+encodeURIComponent('Arrepentimiento '+codigo)+'&body='+encodeURIComponent(texto().replace(/\n/g,'\r\n'))};
+['app','dato'].forEach(i=>$(i).addEventListener('input',arma));arma();
+$('copiar').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(texto());$('aviso').textContent='Copiado. Falta mandarlo por correo.'}catch{$('aviso').textContent='No se pudo copiar. Escribinos con tu código de trámite.'}});
+</script>
+</body></html>
