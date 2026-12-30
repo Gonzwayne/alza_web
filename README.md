@@ -7,7 +7,7 @@ Página de descargas de Alza Tags y Alza Club.
 
 ## Subir una versión nueva
 
-1. En Releases, abrí `descargas` y reemplazá `alza-tags.apk` o `alza-club.apk` por el nuevo, con el mismo nombre.
+1. En la carpeta `descargas`, reemplazá `alza-tags.apk` o `alza-club.apk` por el nuevo, con el mismo nombre. GitHub no acepta archivos de más de 100 MB.
 2. En `version.json`, subí `versionCode` y `versionName` de esa app.
 
 El link de descarga no cambia.
