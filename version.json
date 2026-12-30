@@ -1,0 +1,12 @@
+{
+  "alza_tags": {
+    "versionCode": 1,
+    "versionName": "1.0.0",
+    "apkUrl": "https://github.com/Gonzwayne/alza/releases/download/descargas/alza-tags.apk"
+  },
+  "alza_club": {
+    "versionCode": 1,
+    "versionName": "1.0.0",
+    "apkUrl": "https://github.com/Gonzwayne/alza/releases/download/descargas/alza-club.apk"
+  }
+}

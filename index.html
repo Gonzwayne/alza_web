@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<title>Alza Tags y Alza Club</title>
+<meta name="claude:search" content="Página de presentación y descargas de dos apps de Android: Alza Tags, con hashtags, títulos, miniaturas, ideas y calendario para creadores, y Alza Club, una comunidad por puntos en versión de prueba. Cada app tiene su presentación con un celular de demostración que se puede usar. Incluye galería de miniaturas, comparación entre gratis y Premium, preguntas y redes del creador. Fondo negro con neón celeste y rosa. Landing page de apps.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Alza Tags y Alza Club, dos apps para Android: herramientas para tus videos y una comunidad por puntos.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wdth,wght@62..125,400..900&family=Archivo+Black&family=Comic+Relief:wght@700&family=Lora:wght@700&family=Poppins:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#05050a;--card:#10101a;--line:#2a2a3d;--ink:#f3f3fa;--soft:#b9b9cc;--cian:#00f0ff;--rosa:#ff2bd6;--verde:#39ff14}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:76px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);color-scheme:dark;font:16px/1.55 Poppins,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,Arial,sans-serif;font-stretch:118%;font-weight:850;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,4.6vw,52px)}h2{font-size:clamp(28px,3.6vw,42px)}h3{font-size:20px;line-height:1.2}
+p{margin:0;max-width:62ch}a{color:inherit}ul{margin:0;padding:0;list-style:none}
+button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--rosa);outline-offset:3px}
+.band{padding-block:clamp(48px,7vw,92px)}
+.band,header,footer,.ad{padding-inline:max(16px,calc((100vw - 1200px)/2),4vw)}
+.soft{color:var(--soft)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:10px 24px;border-radius:99px;border:2px solid var(--cian);background:var(--cian);color:#001014;font-weight:700;text-decoration:none;cursor:pointer}
+.btn:hover{background:#7ff7ff}.btn.line{background:none;color:var(--cian)}.btn.line:hover{background:#00f0ff22}
+
+header{position:sticky;top:0;z-index:9;display:flex;align-items:center;gap:26px;min-height:64px;background:#05050af2;border-bottom:1px solid var(--line)}
+header a{text-decoration:none;min-height:44px;display:flex;align-items:center}
+header .marca{margin-right:auto;gap:10px;font:850 20px Archivo,Arial,sans-serif;font-stretch:118%}
+header svg{width:32px;height:32px}header .btn{padding:4px 16px;min-height:44px;font-size:15px}
+header>div{display:flex;align-items:center;gap:14px}header>.nav{margin-inline:auto;gap:22px}header .marca{margin:0}
+@media(max-width:1080px){header>.nav{display:none}header{justify-content:space-between}}
+@media(max-width:680px){header{position:static;display:grid;gap:0;padding-block:8px}header>div{padding-block:4px;width:100%}header .marca{margin-right:auto}html{scroll-padding-top:16px}}
+
+.hero{position:relative;overflow:hidden;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,5vw,80px);align-items:center;padding-block:clamp(32px,4vw,56px)}
+.hero>svg{position:absolute;left:52%;top:50%;width:54%;translate:0 -50%}
+.hero>div{position:relative}
+#club{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);background:#10101a}#club>svg{left:-8%}#club .dice{order:2}
+.aviso2{padding:12px 16px;border-radius:12px;background:#2a0a24;font-size:15px!important}
+.ct{text-align:center}.saldo{font-size:32px;font-weight:700;color:var(--verde);text-shadow:0 0 12px var(--verde);line-height:1.2}
+.scr .b.b:disabled{background:#23232f;border-color:#23232f;color:#a5a5b5;cursor:default}
+.cta{margin-top:12px;padding:12px;border:1.5px solid var(--cian);border-radius:16px;background:var(--card);box-shadow:0 0 12px #00f0ff55}
+.cta>div{display:flex;gap:10px;align-items:center}.cta i{flex:none;width:42px;height:42px;display:grid;place-items:center;border-radius:50%;border:2px solid var(--cian);color:var(--cian);font:700 18px Poppins}.cta strong{display:block;color:var(--cian)}
+.dice{display:grid;gap:22px;justify-items:start}.dice p{font-size:18px}.dice .cual{display:flex;align-items:center;gap:12px;font:850 24px Archivo,Arial,sans-serif;font-stretch:118%;color:var(--cian)}.cual svg{width:44px;height:44px}
+.fila{display:flex;flex-wrap:wrap;gap:12px}
+.tel{width:min(340px,100%);margin-inline:auto;padding:10px;border-radius:44px;background:linear-gradient(135deg,#3c3c52,#15151f 40%,#2a2a3a);box-shadow:0 30px 70px #000c}
+.pant{position:relative;height:590px;border-radius:35px;background:var(--bg);overflow:hidden;display:flex;flex-direction:column}
+.pant::before{content:"";flex:none;width:84px;height:22px;border-radius:20px;background:#000;border:1px solid #1d1d2a;margin:9px auto 2px}
+.pant>b{font-size:22px;color:var(--cian);text-shadow:0 0 12px var(--cian);padding:2px 16px 4px}
+.tabs{display:flex;overflow-x:auto;scrollbar-width:none;border-bottom:1px solid var(--line);flex:none}
+.tabs button{flex:none;min-height:44px;padding:0 14px;border:0;border-bottom:3px solid transparent;background:none;color:var(--soft);font-size:14px;cursor:pointer}
+.tabs [aria-pressed=true]{color:var(--cian);border-color:var(--cian)}
+.tabs button:focus-visible{outline-offset:-3px}
+.scr{flex:1;overflow-y:auto;padding:14px 16px 20px;font-size:14px;scrollbar-width:thin;scrollbar-color:#444 transparent}
+.scr h4{margin:0 0 8px;font-size:16px;color:var(--cian);text-shadow:0 0 9px var(--cian)}
+.scr h4.r{color:var(--rosa);text-shadow:0 0 9px var(--rosa);margin-top:14px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+.chips button{min-height:36px;padding:3px 11px;border-radius:9px;border:1px solid var(--verde);background:var(--card);color:var(--verde);font-size:13px;cursor:pointer}
+.chips [aria-pressed=true]{background:#4a0d3e}.chips .no{border-color:#555;color:#a5a5b5}
+.scr input[type=text],.scr input[type=number]{width:100%;height:46px;padding:0 12px;font-size:16px;border:1px solid #55556e;border-radius:8px;background:var(--card);margin-bottom:12px}
+.tags{font-weight:700;font-size:17px;line-height:1.5;color:var(--verde);text-shadow:0 0 9px #39ff1499;overflow-wrap:anywhere;margin-bottom:12px}
+.scr .b{display:block;width:100%;min-height:44px;border-radius:99px;border:1px solid var(--rosa);background:none;color:var(--rosa);margin-top:8px;cursor:pointer;font-weight:600}
+.scr .b.f{background:var(--cian);border-color:var(--cian);color:#001014}
+.it{display:flex;align-items:center;gap:10px;width:100%;min-height:46px;padding:7px 0;border:0;border-bottom:1px solid #1d1d2b;background:none;text-align:left;color:#dff}
+button.it{cursor:pointer}.it span{flex:1}.it i{font-style:normal;color:var(--cian);font-size:12px}.it input{width:20px;height:20px;accent-color:var(--cian)}
+.aviso{position:absolute;inset:auto 12px 12px;padding:11px 14px;border-radius:8px;background:#f3f3fa;color:#111;font-size:14px;opacity:0;transition:opacity .2s;pointer-events:none}.aviso.on{opacity:1}
+.nota{font-size:13px;color:var(--soft);text-align:center;margin:14px auto 0;width:fit-content;padding:4px 14px;border-radius:99px;background:var(--bg)}
+
+.mini{position:relative;container-type:inline-size;aspect-ratio:16/9;overflow:hidden;display:grid;place-items:end center;border-radius:6px;background:linear-gradient(135deg,var(--a),var(--z))}
+.mini::before{content:"";position:absolute;inset:0}
+.marco::before{inset:2.5%;border:1.2cqw solid var(--c);border-radius:3cqw;box-shadow:0 0 5cqw var(--c),inset 0 0 5cqw var(--c)}
+.rayos::before{background:repeating-conic-gradient(color-mix(in srgb,var(--c) 20%,transparent) 0 10deg,transparent 10deg 22.5deg)}
+.franjas::before{background:linear-gradient(110deg,transparent 48%,color-mix(in srgb,var(--c) 45%,transparent) 48% 55%,transparent 55% 64%,color-mix(in srgb,var(--c) 33%,transparent) 64% 71%,transparent 71% 80%,color-mix(in srgb,var(--c) 21%,transparent) 80% 87%,transparent 87%)}
+.halo::before{background:radial-gradient(color-mix(in srgb,var(--c) 26%,transparent),transparent 50%,#0009)}
+.mini b{position:relative;padding:0 6% 7%;text-align:center;font-size:13cqw;line-height:1.08;text-transform:uppercase;overflow-wrap:anywhere;color:#fff;-webkit-text-stroke:1.8cqw #000;paint-order:stroke fill;text-shadow:0 1cqw 3cqw #000}
+.mini em{position:absolute;left:5%;top:9%;padding:.6cqw 3cqw;border-radius:1.5cqw;background:var(--c);color:#000;font:700 5cqw Poppins,sans-serif;text-transform:uppercase}
+
+.pasos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:38px 40px;margin-top:40px}
+.pasos li{display:grid;gap:8px;align-content:start;padding-top:18px;border-top:2px solid var(--cian)}
+.pasos button{justify-self:start;min-height:44px;padding:0;border:0;background:none;color:var(--cian);font-weight:600;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+@media(max-width:800px){.pasos{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px 22px}}
+
+#miniaturas{background:#10101a}
+.cab{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:20px 48px;align-items:end;margin-bottom:28px}.cab p{margin-top:12px}
+.cab input{width:100%;height:52px;padding:0 16px;margin-top:6px;border-radius:10px;border:2px solid var(--cian);background:var(--bg);font-size:17px}
+#gal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px 16px}#gal figure{margin:0}#gal figcaption{display:flex;justify-content:space-between;margin-top:7px;font-size:14px}
+@media(max-width:800px){#gal{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+
+table{width:100%;border-collapse:collapse;margin-top:32px}
+th,td{padding:14px 12px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+thead th{font:850 20px Archivo,Arial,sans-serif;font-stretch:118%}tbody th{font-weight:600;padding-left:0}
+td:last-child,thead th:last-child{background:#1d0a1b}thead th:last-child{color:var(--rosa)}
+
+#descargar{background:var(--cian);color:#001014}
+.dos{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px}
+.app{padding:clamp(22px,3vw,40px);border-radius:24px;background:var(--bg);color:var(--ink);display:grid;gap:16px;align-content:start;justify-items:start}
+.app>svg{width:84px;height:84px}.app .fila{width:100%}
+.app ol{margin:0;padding-left:20px}.app li{padding:2px 0}
+.esp{border:2px dashed var(--cian);border-radius:99px;padding:11px 22px;color:var(--cian);font-weight:700}
+.ojo{padding:14px 16px;border-radius:12px;background:#2a0a24;font-size:15px}
+#descargar :focus-visible{outline-color:var(--rosa)}
+
+.ad{padding-block:22px;background:var(--rosa);color:#16000f}
+.ad small{display:block;font-size:13px;margin-bottom:6px}
+.ad a{display:flex;align-items:center;gap:18px;text-decoration:none}
+.ad svg{width:58px;height:58px;flex:none}.ad strong{display:block;font:850 clamp(20px,2.6vw,30px)/1.1 Archivo,Arial,sans-serif;font-stretch:118%}
+.ad span{flex:1}.ad u{font-weight:700;text-underline-offset:4px}
+@media(max-width:600px){.ad a{flex-wrap:wrap}.ad u{width:100%;padding-block:8px}}
+
+.redes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:32px}
+.redes a{display:grid;gap:12px;align-content:start;padding:28px;border-radius:24px;text-decoration:none;color:#fff;min-height:250px}
+.redes svg{width:64px;height:64px}.redes u{align-self:end;font-weight:700;text-underline-offset:4px;overflow-wrap:anywhere}
+.redes a:hover u{text-decoration-thickness:3px}
+details{border-bottom:1px solid var(--line)}summary{padding:18px 0;min-height:44px;font-weight:600;font-size:17px;cursor:pointer}details p{padding-bottom:20px;color:var(--soft)}
+#dudas{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:24px 60px;border-top:1px solid var(--line)}
+footer{padding-block:32px 44px;background:#10101a;font-size:14px;color:var(--soft);display:grid;gap:10px}footer p{max-width:90ch}
+@media(max-width:800px){.hero,#club,.cab,.dos,.redes,#dudas{grid-template-columns:minmax(0,1fr)}.redes a{min-height:0}.hero>svg{top:auto;bottom:40px;left:max(-6%,50% - 280px);width:min(112%,560px);translate:none}#club .dice{order:0}#club>svg{left:max(-6%,50% - 280px)}}
+@media(max-width:600px){table{font-size:14px}th,td{padding:11px 7px}thead th{font-size:16px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<filter id="luz" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="11"/></filter>
+<symbol id="tags" viewBox="80 80 352 352">
+<g id="gato"><path d="M204 112l38 6-45 282-38-6zM324 112l38 6-45 282-38-6z" fill="#00f0ff"/><path d="M117 181h278v38H117zM117 294h278v38H117z" fill="#ff2bd6"/></g></symbol>
+<symbol id="club-logo" viewBox="180 220 664 540"><g id="aa" fill="none" stroke-width="56" stroke-linejoin="round"><path d="M231 720L513 281l282 439" stroke="#00f0ff"/><path d="M371 600l142-149 142 149" stroke="#ff2bd6"/></g></symbol>
+<symbol id="yt" viewBox="0 0 64 64"><rect x="3" y="12" width="58" height="40" rx="12" fill="#fff"/><path d="M26 22l18 10-18 10z" fill="#e00020"/></symbol>
+<symbol id="ig" viewBox="0 0 64 64"><g fill="none" stroke="#fff" stroke-width="5"><rect x="8" y="8" width="48" height="48" rx="14"/><circle cx="32" cy="32" r="11"/></g><circle cx="46" cy="18" r="3.5" fill="#fff"/></symbol>
+<symbol id="ki" viewBox="0 0 64 64"><path d="M10 8h16v14h6v-7h7V8h16v16h-7v6h-6v4h6v6h7v16H39v-7h-7v-7h-6v14H10z" fill="#53fc18"/></symbol>
+</svg>
+
+<header>
+<div><a class="marca" href="#inicio"><svg aria-hidden="true"><use href="#tags"/></svg>Alza Tags</a><a class="btn" href="#descargar" aria-label="Descargar Alza Tags">Descargar</a></div>
+<div class="nav"><a href="#funciones">Qué hacen</a><a href="#premium">Premium</a><a href="#redes">Redes</a></div>
+<div><a class="marca" href="#club"><svg aria-hidden="true"><use href="#club-logo"/></svg>Alza Club</a><a class="btn" href="#club-app" aria-label="Descargar Alza Club">Descargar</a></div>
+</header>
+
+<main>
+<section id="inicio" class="band hero">
+<svg viewBox="80 80 352 352" aria-hidden="true"><use href="#gato" filter="url(#luz)"/><use href="#gato"/></svg>
+<div class="dice">
+<p class="cual"><svg aria-hidden="true"><use href="#tags"/></svg>Alza Tags</p>
+<h1>Hashtags, títulos y miniaturas para tus videos</h1>
+<p>Alza Tags es una app para Android que te ayuda a preparar lo que publicás en Instagram, YouTube y otras redes. Elegís el tema, copiás lo que te sirve y te organizás la semana.</p>
+<div class="fila"><a class="btn" href="#descargar">Descargar para Android</a><a class="btn line" href="#funciones">Ver qué hace</a></div>
+<p class="soft" style="font-size:15px">No te pide cuenta ni contraseña. Tus datos quedan en tu celular.</p>
+</div>
+<div>
+<div class="tel"><div class="pant"><b>Alza Tags</b><div class="tabs" id="tabs"></div><div id="app" class="scr"></div><div class="aviso" role="status"></div></div></div>
+<p class="nota">Este celular funciona: tocá las pestañas y probala.</p>
+</div>
+</section>
+
+<section id="club" class="band hero">
+<svg viewBox="180 220 664 540" aria-hidden="true"><use href="#aa" filter="url(#luz)"/><use href="#aa"/></svg>
+<div class="dice">
+<p class="cual"><svg aria-hidden="true"><use href="#club-logo"/></svg>Alza Club</p>
+<h2 style="font-size:clamp(32px,4.4vw,50px)">Seguí cuentas, sumá puntos y aparecé en la lista</h2>
+<p>Alza Club es una comunidad para Android. Descubrís cuentas de Instagram, ganás puntos por seguirlas y los usás para que otras personas vean la tuya.</p>
+<div class="fila"><a class="btn" href="#club-app">Descargar para Android</a><a class="btn line" href="#club-como">Ver qué hace</a></div>
+<p class="aviso2">Es una versión de prueba. Instagram prohíbe el intercambio de seguidores y puede limitar o suspender tu cuenta. No garantiza seguidores.</p>
+</div>
+<div>
+<div class="tel"><div class="pant"><b>Alza Club</b><div id="app2" class="scr"></div><div class="aviso" role="status"></div></div></div>
+<p class="nota">También funciona: seguí las dos cuentas y subí la captura.</p>
+</div>
+</section>
+
+<!-- ESPACIO DE PUBLICIDAD 1: para poner un anuncio (por ejemplo AdSense), reemplazá el <a>…</a> de abajo por el código del anuncio. -->
+<aside class="ad" aria-label="Publicidad"><small>Publicidad</small>
+<a data-red="youtube" href="#"><svg aria-hidden="true"><use href="#yt"/></svg><span><strong>Guías y pruebas de videojuegos en YouTube</strong>Suscribite a @gonzwayne1648</span><u>Ir al canal</u></a></aside>
+
+<section id="funciones" class="band">
+<h2>Alza Tags, de la idea al video publicado</h2>
+<ul class="pasos" id="pasos"></ul>
+</section>
+
+<section id="miniaturas" class="band">
+<div class="cab"><div><h2>Ocho estilos de miniatura en Alza Tags</h2><p class="soft">Horizontal para YouTube o vertical para Reels y Shorts. Podés poner tu foto de fondo, elegir entre cinco letras y seis colores, y guardarla en tu galería.</p></div>
+<label>Escribí tu título y miralo en todos<input id="titulo" maxlength="40" placeholder="Mi mejor jugada" autocomplete="off"></label></div>
+<div id="gal"></div>
+</section>
+
+<section id="premium" class="band">
+<h2>En Alza Tags, lo gratis alcanza para empezar</h2>
+<table><thead><tr><th><span style="position:absolute;clip-path:inset(50%)">Función</span></th><th>Gratis</th><th>Premium</th></tr></thead><tbody id="tabla"></tbody></table>
+<p class="soft" style="margin-top:20px">Premium es una suscripción mensual que se paga por Google Play y se cancela cuando quieras. Todavía no está habilitada: vas a ver el precio dentro de la app antes de pagar.</p>
+</section>
+
+<section id="club-como" class="band" style="background:#10101a">
+<h2>Cómo funciona Alza Club</h2>
+<ul class="pasos">
+<li><h3>Seguís</h3><p class="soft">Elegís cuentas de la lista y las seguís en Instagram. Hay un tope de 100 por día.</p></li>
+<li><h3>Ganás puntos</h3><p class="soft">Subís una captura de tus seguidos y sumás 10 puntos por cada cuenta verificada.</p></li>
+<li><h3>Aparecés</h3><p class="soft">Con 500 puntos tu cuenta está 3 horas en la lista, a la vista de la comunidad.</p></li>
+<li><h3>Empezás con 500 puntos</h3><p class="soft">Son de regalo al entrar y alcanzan para aparecer por primera vez.</p></li>
+<li><h3>Entrás todos los días</h3><p class="soft">La racha te da puntos por día, hasta 50.</p></li>
+<li><h3>Invitás amigos</h3><p class="soft">Sumás 100 puntos por cada invitado verificado, hasta cinco.</p></li>
+</ul>
+</section>
+
+<section id="descargar" class="band">
+<h2 style="margin-bottom:28px">Descargas</h2>
+<div class="dos">
+<article class="app"><svg aria-hidden="true"><use href="#tags"/></svg><h3 style="font-size:30px">Alza Tags</h3>
+<p>Seis herramientas para creadores: hashtags, títulos, miniaturas, ideas, calendario y registro de crecimiento. Gratis para Android.</p>
+<div class="fila" id="bajar"></div>
+<p class="soft" style="font-size:15px">Para iPhone todavía no hay versión.</p></article>
+<article class="app" id="club-app"><svg aria-hidden="true"><use href="#club-logo"/></svg><h3 style="font-size:30px">Alza Club</h3>
+<p>Una comunidad donde seguís cuentas, sumás puntos y con esos puntos aparecés en una lista. Es una versión de prueba, gratis para Android.</p>
+<p class="ojo">Instagram y Meta prohíben el intercambio de seguidores y pueden limitar o suspender las cuentas que participan. La app no garantiza seguidores y no tiene relación con Instagram ni Meta.</p>
+<div class="fila" id="bajar2"></div></article>
+</div>
+</section>
+
+<section id="redes" class="band">
+<h2>Soy gonz, el que hace estas apps</h2>
+<p class="soft" style="margin-top:12px">Seguime para ver los videos y enterarte de las novedades de Alza.</p>
+<div class="redes">
+<a data-red="youtube" href="#" style="background:#c4001c"><svg aria-hidden="true"><use href="#yt"/></svg><h3>YouTube</h3><p>Guías, pruebas de juegos y entrevistas en eventos gamer.</p><u>@gonzwayne1648</u></a>
+<a data-red="instagram" href="#" style="background:linear-gradient(135deg,#7a22c9,#c8156b 60%,#c74a00)"><svg aria-hidden="true"><use href="#ig"/></svg><h3>Instagram</h3><p>Novedades de las apps y contacto directo.</p><u>@gonzwayne</u></a>
+<a data-red="kick" href="#" style="background:#16211a"><svg aria-hidden="true"><use href="#ki"/></svg><h3>Kick</h3><p>El canal para los directos que vengan.</p><u>kick.com/gonzwayne</u></a>
+</div>
+</section>
+
+<!-- ESPACIO DE PUBLICIDAD 2: igual que el primero. -->
+<aside class="ad" aria-label="Publicidad"><small>Publicidad</small>
+<a data-red="kick" href="#"><svg aria-hidden="true" style="background:#16211a;border-radius:12px;padding:9px"><use href="#ki"/></svg><span><strong>Seguí el canal de Kick</strong>Para no perderte los directos cuando arranquen</span><u>Seguir a gonzwayne</u></a></aside>
+
+<section id="dudas" class="band">
+<h2>Preguntas frecuentes</h2>
+<div>
+<details><summary>¿Me consiguen seguidores?</summary><p>Ninguna de las dos garantiza seguidores. Alza Tags te ayuda a preparar mejor tus publicaciones y a llevar un registro. Cuánto crece tu cuenta depende de lo que publicás y de tu público.</p></details>
+<details><summary>¿Los hashtags son tendencias en vivo?</summary><p>No, son listas armadas a mano por tema. Te da hasta cinco por publicación, que es el máximo que admite Instagram.</p></details>
+<details><summary>¿Se conectan con mi Instagram?</summary><p>No, y nunca te piden la contraseña. En Alza Tags los seguidores los anotás vos. Alza Club abre los perfiles en Instagram y lee en tu celular las capturas que elegís.</p></details>
+<details><summary>¿Qué pasa con mis datos en Alza Tags?</summary><p>Tus hashtags favoritos, tu calendario y los seguidores que anotás se guardan en tu celular y no los recibimos. Según cómo tengas configurado Android, pueden entrar en la copia de seguridad de tu cuenta de Google. Para borrarlos, desinstalá la app.</p></details>
+<details><summary>¿Qué datos guarda Alza Club?</summary><p>Un identificador anónimo, tu usuario de Instagram, tus puntos, tu racha, quién te invitó y las cuentas que marcaste. Mientras estás en la lista, las demás personas ven tu usuario. Los datos se guardan en Firebase, un servicio de Google, y los borrás desde Ajustes. Las capturas no se suben a nuestros servidores.</p></details>
+</div>
+</section>
+</main>
+
+<footer>
+<p>Alza Tags y Alza Club son apps independientes. No tienen relación con Instagram, Meta, YouTube, Google, Kick ni con las empresas de los juegos que se nombran.</p>
+<p>Contacto: <a data-red="instagram" href="#">@gonzwayne en Instagram</a></p>
+</footer>
+
+<script>
+/* ===== LO QUE SE CAMBIA =====
+   Pegá el link de descarga entre las comillas y el botón de esa app se activa solo.
+   Links fijos, para cuando los instaladores estén subidos:
+   https://github.com/Gonzwayne/alza/releases/download/descargas/alza-tags.apk
+   https://github.com/Gonzwayne/alza/releases/download/descargas/alza-club.apk */
+const LINKS = {
+  alzaTags: "",
+  alzaClub: "",
+  youtube: "https://www.youtube.com/@gonzwayne1648",
+  instagram: "https://www.instagram.com/gonzwayne/",
+  kick: "https://kick.com/gonzwayne"
+};
+/* ============================ */
+{
+const $=s=>document.querySelector(s),$$=s=>document.querySelectorAll(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+$$('[data-red]').forEach(a=>{a.href=LINKS[a.dataset.red];a.target='_blank';a.rel='noopener'});
+const bajar=(id,n,l)=>{$(id).innerHTML=l
+ ?`<a class="btn" target="_blank" rel="noopener" href="${esc(l)}">Descargar ${n}</a>`
+ :`<span class="esp">Descarga disponible muy pronto</span><a class="btn line" target="_blank" rel="noopener" href="${LINKS.instagram}">Avisos en Instagram</a>`};
+bajar('#bajar','Alza Tags',LINKS.alzaTags);bajar('#bajar2','Alza Club',LINKS.alzaClub);
+
+const TEMAS={'GTA 6':'gta6 gtavi gta vicecity leonida rockstargames gtaclips gtamemes','Videojuegos':'gaming gamer videojuegos gameplay juegos gamerlatino gamingargentina clips streamer pcgaming','Comida':'comida recetas cocina foodie comidacasera recetasfaciles gastronomia postres','Fitness':'fitness entrenamiento gym rutina deporte running vidaactiva gymargentina','Viajes':'viajes viajar turismo mochileros paisajes viajeros argentina aventura','Música':'musica cancion cover musicos guitarra musicanueva artista envivo','Humor':'humor memes risas comedia humorargentino videosgraciosos memesenespañol'};
+const NICHOS=['Minecraft','Fortnite','Free Fire','Shooters','Streaming'];
+const TITULOS={Jugada:['La mejor jugada que hice en {j}','No puedo creer que esto salió en {j}'],Gracioso:['El error más tonto que cometí en {j}','Cosas que solo pasan en {j}'],Tutorial:['Un truco de {j} que conviene saber','Cómo mejorar en {j} en poco tiempo'],Reto:['Intenté ganar en {j} con una sola arma','{j}, pero ustedes eligen las reglas']};
+const IDEAS={'GTA 6':['Tu momento más loco en Leonida en 15 segundos','Un lugar curioso del mapa que encontraste','Escapá de la policía con el peor vehículo'],Videojuegos:['Tu mejor jugada de la semana en 15 segundos','El error más gracioso de tu última partida','Preguntá qué juego quieren ver mañana'],Comida:['Receta en 30 segundos con tres ingredientes','El paso que todos hacen mal','Que elijan la próxima receta'],Viajes:['Un lugar poco conocido cerca tuyo','Cuánto gastaste en un día','Lo que llevás siempre en la mochila'],Humor:['Una situación que le pasa a todos','Expectativa contra realidad','Respondé un comentario con un video']};
+const ESTILOS=[['Neón','#07071a','#2a0a4a','#00f0ff','marco','Mi mejor jugada','Anton'],['Fuego','#3a0000','#e85d04','#ffd60a','rayos','Uno contra cuatro','Archivo Black'],['Victoria','#00281a','#00a35c','#ffe066','rayos','Ganamos la final','Anton'],['Terror','#000','#3d0000','#ff2020','halo','No entres ahí','Lora'],['Vice','#3a1c71','#ff6f91','#00f5d4','franjas','Paseo nocturno','Poppins'],['Bloques','#14361b','#5b8c2a','#d9a441','marco','Mi primera base','Comic Relief'],['Torneo','#0b132b','#1c5d99','#ffb703','franjas','Gran torneo','Archivo Black'],['Minimal','#111','#2b2b2b','#fff','halo','Guía rápida','Poppins']];
+const mini=(e,t,tag='Nuevo')=>`<div class="mini ${e[4]}" style="--a:${e[1]};--z:${e[2]};--c:${e[3]}"><b style="font-family:'${e[6]}',Impact,sans-serif">${esc(t)}</b><em>${tag}</em></div>`;
+
+const S={tab:'Hashtags',tema:'GTA 6',pal:'',tanda:0,juego:'GTA 6',tipo:'Jugada',est:0,txt:'Mi mejor jugada',it:'GTA 6',planes:[['Un truco que casi nadie conoce',1],['Top 3 momentos del mes',0]],seg:[120,134,131,150,162],club:{saldo:480,hoy:0,f:[0,0],lista:0}};
+const chips=(k,l,no=[])=>`<div class="chips">${l.map(t=>`<button data-k="${k}" data-v="${t}" aria-pressed="${S[k]===t}">${t}</button>`).join('')}${no.length?`<button class="no" data-no>+${no.length} con Premium</button>`:''}</div>`;
+const tags=()=>{const l=TEMAS[S.tema].split(' '),p=S.pal.toLowerCase().replace(/[^a-z0-9áéíóúüñ]/g,''),r=new Set(p?['#'+p]:[]);for(let i=0;i<l.length&&r.size<5;i++)r.add('#'+l[(S.tanda*5+i)%l.length]);return [...r].join(' ')};
+const nom=()=>S.juego.trim()||'este juego';
+/* cada pestaña: controles fijos y la parte que cambia al escribir */
+const P={
+Hashtags:[()=>`<h4>¿De qué es tu publicación?</h4>${chips('tema',Object.keys(TEMAS),NICHOS)}<input type="text" id="d-pal" data-in="pal" aria-label="Palabra propia" placeholder="Palabra propia, ej: tu juego" value="${esc(S.pal)}" maxlength="24">`,
+ ()=>`<div class="tags">${tags()}</div><button class="b f" data-copy="${tags()}">Copiar</button><button class="b" data-otra>Otra combinación</button>`],
+'Títulos':[()=>`<input type="text" id="d-juego" data-in="juego" aria-label="Nombre del juego" placeholder="Nombre del juego" value="${esc(S.juego)}" maxlength="24">${chips('tipo',Object.keys(TITULOS))}`,
+ ()=>{const c=t=>`<button class="it" data-copy="${esc(t)}"><span>${esc(t)}</span><i>Copiar</i></button>`;return `<h4>Títulos</h4>${TITULOS[S.tipo].map(t=>c(t.replaceAll('{j}',()=>nom()))).join('')}<h4 class="r">Descripción</h4>${c(`Nuevo video de ${nom()}. ¿Qué habrías hecho vos? Dejalo en los comentarios.`)}`}],
+Miniaturas:[()=>`<div id="d-prev"></div><input type="text" id="d-txt" data-in="txt" aria-label="Texto principal" value="${esc(S.txt)}" maxlength="40" style="margin-top:14px"><h4>Estilo</h4><div class="chips">${ESTILOS.slice(0,2).map((e,i)=>`<button data-est="${i}" aria-pressed="${S.est===i}">${e[0]}</button>`).join('')}<button class="no" data-no>+6 con Premium</button></div>`,()=>''],
+Ideas:[()=>`<h4 class="r" style="margin-top:0">Horarios sugeridos</h4>Lunes a viernes: 12 a 14 h y 19 a 22 h<br>Sábados y domingos: 11 a 13 h y 18 a 21 h<br><br>${chips('it',Object.keys(IDEAS))}`,
+ ()=>IDEAS[S.it].map(t=>`<button class="it" data-plan="${t}"><span>${t}</span><i>Agendar</i></button>`).join('')],
+Calendario:[()=>'<h4>Tu calendario</h4>',()=>S.planes.map((p,i)=>`<label class="it"><input type="checkbox" id="d-p${i}" data-hecho="${i}" ${p[1]?'checked':''}><span>${p[0]}</span></label>`).join('')+'<button class="b" data-ir="Ideas">Buscar ideas para agendar</button>'],
+Crecimiento:[()=>'<input type="number" id="d-seg" min="0" max="999999999" aria-label="Seguidores que tenés hoy" placeholder="Seguidores que tenés hoy"><button class="b f" data-anotar style="margin:0 0 16px">Anotar</button>',
+ ()=>{const v=S.seg.slice(-5),a=Math.min(...v),r=Math.max(...v)-a||1,d=v.at(-1)-v[0],q=v.map((n,i)=>[8+i*66,100-(n-a)/r*88]);return `<div class="tags" style="${d<0?'color:var(--rosa);text-shadow:none':''}">${d<0?'':'+'}${d} en estos registros</div><svg viewBox="0 0 280 110" role="img" aria-label="Gráfico de seguidores anotados"><polyline points="${q.join(' ')}" fill="none" stroke="#00f0ff" stroke-width="3"/>${q.map(p=>`<circle cx="${p[0]}" cy="${p[1]}" r="5" fill="#ff2bd6"/>`).join('')}</svg>${[...v].reverse().map(n=>`<div class="it"><span>${n} seguidores</span></div>`).join('')}<p class="nota">Números de ejemplo.</p>`}]};
+const TABS=Object.keys(P);
+$('#tabs').innerHTML=TABS.map(t=>`<button data-tab="${t}">${t}</button>`).join('');
+const sal=()=>{$('#d-out').innerHTML=P[S.tab][1]();if($('#d-prev'))$('#d-prev').innerHTML=mini(ESTILOS[S.est],S.txt)};
+const pinta=()=>{$('#app').innerHTML=P[S.tab][0]()+'<div id="d-out"></div>';sal()};
+const ir=t=>{S.tab=t;$$('#tabs button').forEach(b=>{const on=b.dataset.tab===t;b.setAttribute('aria-pressed',on);if(on)$('#tabs').scrollLeft=b.offsetLeft-90});$('#app').scrollTop=0;pinta()};
+const avisa=(t,en='#inicio')=>{const a=$(en+' .aviso');a.textContent=t;a.classList.add('on');clearTimeout(a.r);a.r=setTimeout(()=>a.classList.remove('on'),2200)};
+/* demostración de Alza Club: 0 sin seguir, 1 pendiente, 2 verificada */
+const club=()=>{const c=S.club,p=c.f.filter(x=>x===1).length;$('#app2').innerHTML=`<div class="ct"><div class="saldo">${c.saldo} puntos</div>Pendientes: ${p*10} puntos · Hoy: ${c.hoy} de 100<br><span style="color:var(--rosa);font-weight:600">Racha: 2 días · hoy +20</span></div>${c.lista?'<div class="ct" style="margin:10px 0">Tu tiempo en la lista<div class="saldo" style="color:var(--rosa);text-shadow:0 0 12px var(--rosa)">03:00:00</div></div>':`<button class="b f" data-c="lista" ${c.saldo<500?'disabled':''}>Aparecer en la lista (500 puntos)</button>`}<button class="b f" data-c="captura" ${p?'':'disabled'}>Subir captura de Seguidos</button>${['ejemplo.viajes','ejemplo.cocina'].map((u,i)=>`<div class="cta"><div><i>E</i><span><strong>@${u}</strong>En la lista ahora</span></div><button class="b" data-c="${i}" ${c.f[i]?'disabled':''}>${['Seguir y ganar puntos','Pendiente de verificación','Siguiendo'][c.f[i]]}</button></div>`).join('')}<p class="nota">Cuentas y puntos de ejemplo.</p>`};
+$('#app2').addEventListener('click',e=>{const k=e.target.closest('button')?.dataset.c,c=S.club;if(!k)return;
+ if(k==='captura'){const n=c.f.filter(x=>x===1).length;c.f=c.f.map(x=>x?2:0);c.saldo+=n*10;avisa(`Verificados ${n} follows: +${n*10} puntos`,'#club')}
+ else if(k==='lista'){c.saldo-=500;c.lista=1;avisa('Ya estás en la lista','#club')}
+ else{c.f[k]=1;c.hoy++;avisa('En la app se abre el perfil en Instagram','#club')}
+ club();($(`#app2 [data-c="${k}"]:enabled`)||$('#app2 button:enabled'))?.focus({preventScroll:true})});
+$('#tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(b)ir(b.dataset.tab)});
+$('#app').addEventListener('input',e=>{const k=e.target.dataset.in;if(k){S[k]=e.target.value;sal()}});
+$('#app').addEventListener('change',e=>{const i=e.target.dataset.hecho;if(i)S.planes[i][1]=+e.target.checked});
+$('#app').addEventListener('click',async e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;
+ if('no'in d)avisa('Esto viene con Premium');
+ else if(d.k){S[d.k]=d.v;if(d.k==='tema')S.tanda=0;pinta();$(`#app [data-v="${d.v}"]`)?.focus({preventScroll:true})}
+ else if(d.est){S.est=+d.est;pinta()}
+ else if('otra'in d){S.tanda++;sal();$('[data-otra]').focus({preventScroll:true})}
+ else if(d.copy){try{await navigator.clipboard.writeText(d.copy);avisa('Copiado')}catch{avisa('No se pudo copiar')}}
+ else if(d.plan){if(S.planes.some(p=>p[0]===d.plan))avisa('Ya está en tu calendario');else if(S.planes.filter(p=>!p[1]).length>=5)avisa('Gratis podés tener 5 pendientes');else{S.planes.push([d.plan,0]);avisa('Sumada al calendario para mañana')}}
+ else if(d.ir)ir(d.ir);
+ else if('anotar'in d){const c=$('#d-seg'),n=parseInt(c.value,10);if(n>=0){S.seg.push(n);c.value='';sal()}else avisa('Escribí un número')}
+});
+
+$('#pasos').innerHTML=[['Ideas','Encontrá qué grabar','Ideas de GTA 6, videojuegos, comida, fitness, viajes, música y humor, con horarios sugeridos para publicar.'],['Títulos','Ponele título','Escribís el nombre del juego y te arma títulos de jugada, graciosos, de tutorial o de reto, más una descripción.'],['Miniaturas','Diseñá la miniatura','Elegís estilo, letra y color, sumás tu foto y la guardás en el celular.'],['Hashtags','Copiá los hashtags','Cinco por publicación según el tema, con tu propia palabra primero. Guardás tus combinaciones favoritas.'],['Calendario','Organizá la semana','Agendás qué vas a publicar cada día y lo marcás cuando está hecho.'],['Crecimiento','Seguí tu progreso','Anotás cuántos seguidores tenés y ves el cambio en un gráfico.']].map(p=>`<li><h3>${p[1]}</h3><p class="soft">${p[2]}</p><button data-ver="${p[0]}">Probar ${p[0]}</button></li>`).join('');
+$('#pasos').addEventListener('click',e=>{const t=e.target.dataset.ver;if(t){ir(t);$('#inicio .tel').scrollIntoView({block:'center'});$(`[data-tab="${t}"]`).focus({preventScroll:true})}});
+$('#tabla').innerHTML=[['Hashtags','7 temas','Suma Minecraft, Fortnite, Free Fire, shooters y streaming'],['Favoritos','3 combinaciones','Sin límite'],['Títulos','2 por tipo de video','5 por tipo de video'],['Miniaturas','2 estilos','Los 8 estilos'],['Ideas','3 por tema','Todas, más los packs de juegos'],['Calendario','5 pendientes','Sin límite y semana gamer armada'],['Crecimiento','Últimos 5 registros','Historial completo']].map(f=>`<tr><th scope="row">${f[0]}</th><td>${f[1]}</td><td>${f[2]}</td></tr>`).join('');
+const gal=()=>{const t=$('#titulo').value.trim();$('#gal').innerHTML=ESTILOS.map((e,i)=>`<figure>${mini(e,t||e[5])}<figcaption>${e[0]}<span class="soft">${i<2?'Gratis':'Premium'}</span></figcaption></figure>`).join('')};
+$('#titulo').addEventListener('input',gal);
+const hot=self.claude?.hot;hot?.snapshot?.(()=>({S,t:$('#titulo').value}));
+const inicio=d=>{if(d?.S)Object.assign(S,d.S);if(d?.t)$('#titulo').value=d.t;ir(S.tab);club();gal()};
+hot?.ready?hot.ready(inicio):inicio(hot?.data);
+}
+</script>
+</body>
+</html>
