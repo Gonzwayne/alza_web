@@ -32,9 +32,9 @@ header>div{display:flex;align-items:center;gap:14px}header>.nav{margin-inline:au
 @media(max-width:680px){header{position:static;display:grid;gap:0;padding-block:8px}header>div{padding-block:4px;width:100%}header .marca{margin-right:auto}html{scroll-padding-top:16px}}
 
 .hero{position:relative;overflow:hidden;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,5vw,80px);align-items:center;padding-block:clamp(32px,4vw,56px)}
-.hero>svg{position:absolute;left:52%;top:50%;width:54%;translate:0 -50%}
+.hero>svg{position:absolute;left:calc(50% + 26px);top:50%;width:min(54%,700px);translate:0 -50%}
 .hero>div{position:relative}
-#club{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);background:#10101a}#club>svg{left:-8%}#club .dice{order:2}
+#club{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);background:#10101a}#club>svg{left:max(-8%,50% - 742px)}#club .dice{order:2}
 .aviso2{padding:12px 16px;border-radius:12px;background:#2a0a24;font-size:15px!important}
 .ct{text-align:center}.saldo{font-size:32px;font-weight:700;color:var(--verde);text-shadow:0 0 12px var(--verde);line-height:1.2}
 .scr .b.b:disabled{background:#23232f;border-color:#23232f;color:#a5a5b5;cursor:default}
