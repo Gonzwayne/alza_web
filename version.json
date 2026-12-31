@@ -6,9 +6,9 @@
     "notas": ["El calendario te avisa en el celular cuando es hora de publicar.", "Guardá tus compras con Google.", "Títulos para tu negocio, miniaturas para Instagram y contenido nuevo cada mes."]
   },
   "alza_club": {
-    "versionCode": 7,
-    "versionName": "1.3.0",
-    "apkUrl": "https://gonzwayne.github.io/alza_web/descargas/alza-club.apk",
-    "notas": ["Guardá tus puntos con Google y recuperalos si reinstalás la app o cambiás de celular.", "Tu propia cuenta se ve en la lista.", "Instrucciones más claras en Likes."]
+    "versionCode": 8,
+    "versionName": "1.4.0",
+    "apkUrl": "https://alzadigital.com.ar/descargas/alza-club.apk",
+    "notas": ["Contá de qué es tu cuenta: rubro, país y una frase.", "Mirá el historial de tus compras y tus puntos.", "Al terminar tu lugar, mirá cuántas personas abrieron tu perfil.", "Ayuda, contacto y botón para reportar cuentas falsas."]
   }
 }
