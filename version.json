@@ -1,8 +1,9 @@
 {
   "alza_tags": {
-    "versionCode": 4,
-    "versionName": "1.1.2",
-    "apkUrl": "https://gonzwayne.github.io/alza_web/descargas/alza-tags.apk"
+    "versionCode": 5,
+    "versionName": "1.2.0",
+    "apkUrl": "https://gonzwayne.github.io/alza_web/descargas/alza-tags.apk",
+    "notas": ["El calendario te avisa en el celular cuando es hora de publicar.", "Guardá tus compras con Google.", "Títulos para tu negocio, miniaturas para Instagram y contenido nuevo cada mes."]
   },
   "alza_club": {
     "versionCode": 7,

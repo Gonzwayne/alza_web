@@ -1,0 +1,89 @@
+{
+  "revision": 1,
+  "meses": [
+    {
+      "mes": "2027-01",
+      "nombre": "enero",
+      "hashtags": {
+        "Verano": ["verano", "verano2027", "vacaciones", "playa", "pileta", "calor", "enero", "finde"],
+        "Año nuevo": ["2027", "metas2027", "nuevoaño", "propositos", "enero", "arrancamos", "objetivos", "habitos"]
+      },
+      "ideas": {
+        "Negocios": [
+          "Contá qué tenés nuevo para este año",
+          "Mostrá cómo trabajan en pleno verano",
+          "Avisá tus horarios de vacaciones con un video corto",
+          "Tres productos que más salen con calor",
+          "Tu meta del año para el negocio, contada en 20 segundos",
+          "Que tus clientes voten qué querés sumar en 2027"
+        ],
+        "Videojuegos": [
+          "Los juegos que más esperás de 2027",
+          "Tu juego pendiente que este año sí terminás",
+          "Reto de verano: una partida por día durante una semana",
+          "El mejor juego para jugar con amigos en vacaciones",
+          "Tu setup con 35 grados de calor",
+          "Tu primera partida del año contra la última de 2026"
+        ]
+      },
+      "titulos": {
+        "Videojuegos": [
+          "Mi primera victoria del año en {j}",
+          "Empecé 2027 jugando {j} y pasó esto",
+          "{j} en vacaciones: una semana sin parar",
+          "Volví a {j} después de mucho tiempo",
+          "Mi meta en {j} para este año"
+        ],
+        "Negocios": [
+          "Arrancamos el año con {j}",
+          "{j} para este verano: lo que conviene saber",
+          "Lo más pedido de {j} en vacaciones",
+          "Qué cambia este año en {j}",
+          "Elegí {j} para el verano con estos tres consejos"
+        ]
+      }
+    },
+    {
+      "mes": "2027-02",
+      "nombre": "febrero",
+      "hashtags": {
+        "San Valentín": ["sanvalentin", "14defebrero", "amor", "regalos", "enamorados", "pareja", "amistad", "febrero"],
+        "Vuelta a clases": ["vueltaaclases", "marzo", "escuela", "utiles", "facultad", "organizacion", "estudiantes", "rutina"]
+      },
+      "ideas": {
+        "Negocios": [
+          "Ideas de regalo para el 14 de febrero",
+          "Mostrá cómo preparás un pedido para regalar",
+          "La historia de un cliente que volvió",
+          "Lo que hay que resolver antes de que empiecen las clases",
+          "Un combo pensado para dos",
+          "Preguntas que te hacen siempre antes de comprar"
+        ],
+        "Videojuegos": [
+          "Los mejores juegos para jugar de a dos",
+          "Jugá una partida con tu pareja o tu mejor amigo",
+          "La pareja más famosa de los videojuegos",
+          "Tu última maratón antes de volver a clases",
+          "Un juego corto para terminar en un fin de semana",
+          "El personaje que más extrañás"
+        ]
+      },
+      "titulos": {
+        "Videojuegos": [
+          "Jugué {j} con mi pareja y terminó así",
+          "{j} de a dos: ¿amistad o traición?",
+          "Última partida de {j} antes de volver a clases",
+          "Por qué me enamoré de {j}",
+          "Un fin de semana entero con {j}"
+        ],
+        "Negocios": [
+          "{j} para regalar el 14 de febrero",
+          "Cómo elegir {j} para otra persona",
+          "Preparate para marzo con {j}",
+          "Una historia de amor con {j}",
+          "Lo que más se regala de {j}"
+        ]
+      }
+    }
+  ]
+}
